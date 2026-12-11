@@ -1,0 +1,17 @@
+{
+  "about": "The colours and patterns a codebook entry can use. Read by src/codebook.ts (the render), render.mjs (the --codebook check) and tools/seedance/codebook.py (the prompt lines and the legend sheet), so all three always agree.",
+  "colors": {
+    "red": "#e3261f",
+    "yellow": "#ffe600",
+    "green": "#1fa84a",
+    "blue": "#1f5fe3",
+    "magenta": "#d81fb5",
+    "orange": "#ff7a00",
+    "cyan": "#00c8d7",
+    "purple": "#7a3cff",
+    "lime": "#9ad600"
+  },
+  "dark": "#141414",
+  "person_pattern": "stripes",
+  "item_patterns": ["checks", "dots", "bands", "solid"]
+}

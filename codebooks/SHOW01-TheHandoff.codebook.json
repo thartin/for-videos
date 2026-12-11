@@ -1,0 +1,48 @@
+{
+  "project": "The Handoff (SHOW01-TheHandoff)",
+  "about": "Example codebook. Each id is an actor id in engine/cinematic/src/templates/showcase.ts. Put your own reference pictures in codebooks/refs/ (they are not shipped) or point ref at any path.",
+  "entries": [
+    {
+      "id": "ALEX",
+      "kind": "person",
+      "name": "Alex",
+      "color": "red",
+      "real": "a man in his thirties in a dark navy bomber jacket over a grey T-shirt and black jeans",
+      "ref": "refs/alex.jpg",
+      "ref_use": "facial features, short dark curly hair and beard"
+    },
+    {
+      "id": "MARA",
+      "kind": "person",
+      "name": "Mara",
+      "color": "yellow",
+      "real": "a woman in her thirties with dark hair pulled back, in a long charcoal wool coat"
+    },
+    {
+      "id": "CASE",
+      "kind": "item",
+      "name": "the suitcase",
+      "color": "orange",
+      "pattern": "checks",
+      "real": "a battered brown leather suitcase with brass clasps",
+      "ref": "refs/suitcase.jpg"
+    },
+    {
+      "id": "DRONE",
+      "kind": "item",
+      "name": "the drone",
+      "color": "cyan",
+      "pattern": "dots",
+      "real": "a small matte black quadcopter with a loudspeaker under its body",
+      "ref": "refs/drone.jpg"
+    },
+    {
+      "id": "PAPER",
+      "kind": "item",
+      "name": "the sheet of paper",
+      "color": "purple",
+      "pattern": "solid",
+      "real": "one flat sheet of plain white paper"
+    }
+  ]
+}
